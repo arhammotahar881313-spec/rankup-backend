@@ -24,6 +24,7 @@ app.use('/api/stats', require('./routes/stats'));
 app.use('/api/friends', require('./routes/friends'));
 app.use('/api/challenges', require('./routes/challenges'));
 app.use('/api/seasons', require('./routes/seasons'));
+app.use('/api/admin', require('./routes/admin'));
 app.use('/api/reservations', require('./routes/reservations'));
 
 // ==========================================
